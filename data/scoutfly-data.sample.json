@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026-04-24-sample",
+  "source": {
+    "name": "mhn.quest",
+    "url": "https://mhn.quest",
+    "extractedAt": "2026-04-24",
+    "extractorVersion": "manual-sample-v1"
+  },
+  "monsters": [
+    {
+      "id": "great_jagras",
+      "name": "Great Jagras",
+      "aliases": [
+        "Great Jagras",
+        "GreatJagrass",
+        "Great Jagrass"
+      ],
+      "parts": [
+        {
+          "id": "head",
+          "name": "Head",
+          "breakable": true,
+          "breakHpPercent": 40,
+          "rewards": [
+            {
+              "materialId": "great_jagras_mane",
+              "materialName": "Great Jagras Mane",
+              "rarity": 3,
+              "sourceIcon": "item/g-jagr/c.png"
+            },
+            {
+              "materialId": "fanged_wyvern_gem",
+              "materialName": "Fanged Wyvern Gem",
+              "rarity": 5,
+              "sourceIcon": "item/g-jagr/e.png"
+            }
+          ]
+        },
+        {
+          "id": "forelegs",
+          "name": "Forelegs",
+          "breakable": true,
+          "breakHpPercent": 40,
+          "rewards": [
+            {
+              "materialId": "great_jagras_claw",
+              "materialName": "Great Jagras Claw",
+              "rarity": 2,
+              "sourceIcon": "item/g-jagr/b.png"
+            },
+            {
+              "materialId": "great_jagras_primescale",
+              "materialName": "Great Jagras Primescale",
+              "rarity": 4,
+              "sourceIcon": "item/g-jagr/d.png"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

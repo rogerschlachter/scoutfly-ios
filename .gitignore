@@ -1,0 +1,13 @@
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Python validation cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Android/iOS build outputs will be expanded when native projects are scaffolded.
+build/
+DerivedData/
